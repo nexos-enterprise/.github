@@ -1,8 +1,8 @@
 <h1 align="center">Nexos Enterprise</h1>
 
 <p align="center">
-  <b>Transformamos necessidades de negócio em soluções digitais.</b><br/>
-  A tecnologia é escolhida de acordo com o problema — não o contrário.
+  <b>Soluções digitais sob medida para empresas.</b><br/>
+  Entendemos o negócio primeiro e escolhemos a tecnologia depois.
 </p>
 
 <p align="center">
@@ -19,31 +19,36 @@
 
 ---
 
-## Sobre nós
+## Sobre a Nexos
 
-A **Nexos Enterprise** desenvolve soluções digitais sob medida para empresas. Começamos pelo entendimento do negócio e só então definimos a tecnologia certa para resolver o problema — com foco em resultado, clareza e evolução contínua.
+A **Nexos Enterprise** transforma necessidades de negócio em soluções digitais. Cada projeto começa pelo entendimento do problema, e só depois definimos a tecnologia mais adequada para resolvê-lo, com foco em resultado, clareza na comunicação e evolução contínua.
 
 ## Serviços
 
-| Serviço | Descrição |
+| Serviço | O que entregamos |
 |---|---|
+| **Raio-X** | Diagnóstico digital do negócio, ponto de partida para definir a solução certa |
 | **Sites e Landing Pages** | Presença digital profissional, rápida e focada em conversão |
 | **E-commerce** | Lojas virtuais e catálogos online |
 | **Sistemas Empresariais** | Automação de processos e ferramentas de gestão |
 | **Aplicações Web** | Soluções sob medida para cada necessidade |
-| **Raio-X** | Diagnóstico digital do seu negócio |
+
+## Como trabalhamos
+
+| Etapa | Descrição |
+|:---:|---|
+| **1. Diagnóstico** | Entendemos o negócio, os processos e os objetivos por meio do Raio-X |
+| **2. Proposta** | Definimos escopo, tecnologia, prazo e investimento |
+| **3. Desenvolvimento** | Construímos a solução com validações ao longo do caminho |
+| **4. Entrega e acompanhamento** | Publicamos a solução e acompanhamos sua evolução |
 
 ## Tecnologias
 
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
-</p>
+| Área | Stack |
+|---|---|
+| **Front-end** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **Back-end** | ![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) |
+| **Banco de dados** | ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) |
 
 ## Equipe
 
@@ -53,16 +58,14 @@ A **Nexos Enterprise** desenvolve soluções digitais sob medida para empresas. 
 | **Enzo Modesto** | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/enzomodestons-droid) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enzo-modesto-819a283b0) |
 | **Pedro Correia** | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/correia44) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-correia-476113437) |
 
-## Contato
+## Vamos conversar?
 
-Tem um projeto em mente? Fale com a gente:
+Conte o que o seu negócio precisa. O primeiro passo é um **Raio-X**, e a partir dele indicamos o caminho mais adequado.
 
-- **Site:** [www.nexosenterprise.com.br](https://www.nexosenterprise.com.br)
-- **E-mail:** [contatonexos.ent@gmail.com](mailto:contatonexos.ent@gmail.com)
-- **WhatsApp:** [(11) 98328-7077](https://wa.me/5511983287077)
+**[www.nexosenterprise.com.br](https://www.nexosenterprise.com.br)** · [contatonexos.ent@gmail.com](mailto:contatonexos.ent@gmail.com) · [(11) 98328-7077](https://wa.me/5511983287077)
 
 ---
 
 <p align="center">
-  <sub>© Nexos Enterprise — tecnologia a serviço do seu negócio.</sub>
+  <sub>© Nexos Enterprise · Tecnologia a serviço do seu negócio</sub>
 </p>
